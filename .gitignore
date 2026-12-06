@@ -221,3 +221,15 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Maven build output
+target/
+
+# VS Code settings
+.vscode/
+
+# Compiled Java files
+*.class
+
+# Temporary Word files
+~$*.docx
